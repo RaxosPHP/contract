@@ -8,7 +8,7 @@
 
 Shared interfaces for Raxos implementations and application extension points.
 
-[Documentation](https://raxos.dev/contract/) | [Packagist](https://packagist.org/packages/raxos/contract) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/contract/) | [Packagist](https://packagist.org/packages/raxos/contract) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Contracts for collections, containers, HTTP, routing, databases and caching.
 - Mail, message-bus, rate-limit, search, barcode and wallet extension points.
@@ -51,7 +51,7 @@ $preferences = new Preferences(darkMode: true);
 $restored = unserialize(serialize($preferences), ['allowed_classes' => [Preferences::class]]);
 ```
 
-Install an implementation package when you need a working client, container or database connection. When upgrading custom implementations to 3.2, review the collection, cursor, ORM-cache and message-queue contract changes in the [migration guide](https://github.com/basmilius/raxos/blob/main/MIGRATION.md). The OAuth factory contracts live in `raxos/oauth2`.
+Install an implementation package when you need a working client, container or database connection. When upgrading custom implementations to 3.2, review the collection, cursor, ORM-cache and message-queue contract changes in the [migration guide](https://github.com/RaxosPHP/workspace/blob/main/MIGRATION.md). The OAuth factory contracts live in `raxos/oauth2`.
 
 ## Documentation
 
@@ -64,13 +64,13 @@ Install an implementation package when you need a working client, container or d
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=contract
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
